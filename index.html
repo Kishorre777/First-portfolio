@@ -1,0 +1,219 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Kishorre C. – Java Backend Developer</title>
+<meta name="claude:search" content="Personal portfolio page of Kishorre C., a Java backend developer and electronics student from Coimbatore, India. Visitors browse projects, internship experience, skills and education in tabs, and can email or open GitHub and LinkedIn. Profile-card layout similar to design portfolio directories.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Source+Serif+4:wght@500;600;700&display=swap" rel="stylesheet">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  --bg:#f6f7fa; --card:#ffffff; --ink:#14213d; --muted:#5b6479; --line:#e2e6ee;
+  --accent:#1f3a8a; --accent-ink:#ffffff; --chip:#eaeffb; --badge:#fff4d6; --badge-ink:#7a5600;
+  color-scheme:light;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    --bg:#0f1420; --card:#171e2e; --ink:#e8ecf5; --muted:#9aa5bd; --line:#27304a;
+    --accent:#8aa4ff; --accent-ink:#0f1420; --chip:#222c47; --badge:#3a2f10; --badge-ink:#f3d58a;
+    color-scheme:dark;
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0f1420; --card:#171e2e; --ink:#e8ecf5; --muted:#9aa5bd; --line:#27304a;
+  --accent:#8aa4ff; --accent-ink:#0f1420; --chip:#222c47; --badge:#3a2f10; --badge-ink:#f3d58a;
+  color-scheme:dark;
+}
+html{scroll-padding-top:env(safe-area-inset-top,0px)}
+*,*::before,*::after{box-sizing:border-box}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.6 Inter,system-ui,-apple-system,"Segoe UI",sans-serif}
+a{color:inherit}
+.wrap{max-width:860px;margin:0 auto;padding:32px 20px 64px}
+.top{display:flex;justify-content:space-between;align-items:center;margin-bottom:20px;color:var(--muted);font-size:14px}
+.top b{color:var(--ink);font-weight:600}
+.profile{background:var(--card);border:1px solid var(--line);border-radius:16px;padding:28px;display:grid;grid-template-columns:112px 1fr;gap:24px;align-items:start}
+.avatar{width:112px;height:112px;border-radius:50%;background:var(--accent);color:var(--accent-ink);display:grid;place-items:center;font:700 40px "Source Serif 4",Georgia,serif;letter-spacing:.02em}
+h1{font:700 34px/1.15 "Source Serif 4",Georgia,serif;margin:0 0 4px}
+.role{font-size:18px;color:var(--muted);margin:0 0 14px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;font-size:14px;color:var(--muted);margin-bottom:16px}
+.badge{display:inline-block;background:var(--badge);color:var(--badge-ink);border-radius:999px;padding:3px 12px;font-size:13px;font-weight:500}
+.actions{display:flex;flex-wrap:wrap;gap:10px}
+.btn{display:inline-block;text-decoration:none;font-weight:500;font-size:14px;padding:9px 16px;border-radius:10px;border:1px solid var(--line);background:var(--card);color:var(--ink)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+.btn:focus-visible,.tab:focus-visible{outline:3px solid var(--accent);outline-offset:2px}
+.about{margin:28px 0 8px}
+.about h2,.panel h2{font:600 22px "Source Serif 4",Georgia,serif;margin:0 0 8px}
+.about p{margin:0;max-width:68ch}
+.tabs{display:flex;gap:4px;border-bottom:1px solid var(--line);margin-top:28px;overflow-x:auto}
+.tab{appearance:none;background:none;border:0;border-bottom:3px solid transparent;color:var(--muted);font:500 15px Inter,system-ui,sans-serif;padding:12px 16px;cursor:pointer;white-space:nowrap}
+.tab[aria-selected="true"]{color:var(--ink);border-bottom-color:var(--accent)}
+.panel{padding-top:24px}
+.panel[hidden]{display:none}
+.item{background:var(--card);border:1px solid var(--line);border-radius:12px;padding:20px 22px;margin-bottom:14px}
+.item h3{margin:0 0 2px;font-size:18px;font-weight:600}
+.item .sub{color:var(--muted);font-size:14px;margin:0 0 10px}
+.item ul{margin:10px 0 0;padding-left:20px}
+.item li{margin-bottom:4px}
+.chips{display:flex;flex-wrap:wrap;gap:6px;margin-top:12px}
+.chip{background:var(--chip);color:var(--accent);border-radius:6px;padding:2px 10px;font-size:13px;font-weight:500}
+.row{display:flex;justify-content:space-between;gap:12px;flex-wrap:wrap}
+.when{color:var(--muted);font-size:14px}
+.skills{display:grid;grid-template-columns:1fr 1fr;gap:14px}
+.skills .item{margin:0}
+.skills h3{font-size:15px}
+footer{margin-top:40px;color:var(--muted);font-size:14px;text-align:center}
+@media (max-width:640px){
+  .profile{grid-template-columns:1fr;padding:22px}
+  .avatar{width:88px;height:88px;font-size:32px}
+  h1{font-size:28px}
+  .skills{grid-template-columns:1fr}
+}
+</style>
+</head>
+<body>
+<div class="wrap">
+  <div class="top"><b>Portfolio</b><span>Kishorre C.</span></div>
+
+  <header class="profile">
+    <div class="avatar" aria-hidden="true">KC</div>
+    <div>
+      <h1>Kishorre C.</h1>
+      <p class="role">Java Backend Developer</p>
+      <div class="facts">
+        <span>Coimbatore, Tamil Nadu, India</span>
+        <span>B.E. Electronics &amp; Communication, 2024–2028</span>
+        <span class="badge">Open to internships</span>
+      </div>
+      <div class="actions">
+        <a class="btn primary" href="mailto:ckishorre2007@gmail.com">Email me</a>
+        <a class="btn" href="https://github.com/Kishorre777" target="_blank" rel="noopener">GitHub</a>
+        <a class="btn" href="https://linkedin.com/in/kishorre-c-0198923a0" target="_blank" rel="noopener">LinkedIn</a>
+      </div>
+    </div>
+  </header>
+
+  <section class="about">
+    <h2>About</h2>
+    <p>I’m an Electronics and Communication Engineering undergraduate focused on Java backend development. I have a solid foundation in Java, Spring Boot, object-oriented programming and relational databases, and I’ve built projects for inventory management, multiplayer auction systems and AI-powered voice interaction. I like building software that is reliable, maintainable and efficient.</p>
+  </section>
+
+  <div class="tabs" role="tablist" aria-label="Portfolio sections">
+    <button class="tab" role="tab" id="t-projects" aria-controls="projects" aria-selected="true" data-tab="projects">Projects</button>
+    <button class="tab" role="tab" id="t-experience" aria-controls="experience" aria-selected="false" data-tab="experience" tabindex="-1">Experience</button>
+    <button class="tab" role="tab" id="t-skills" aria-controls="skills" aria-selected="false" data-tab="skills" tabindex="-1">Skills</button>
+    <button class="tab" role="tab" id="t-education" aria-controls="education" aria-selected="false" data-tab="education" tabindex="-1">Education</button>
+  </div>
+
+  <section class="panel" id="projects" role="tabpanel" aria-labelledby="t-projects">
+    <article class="item">
+      <h3>StockFlow</h3>
+      <p class="sub">Inventory and order management system</p>
+      <ul>
+        <li>Built a system to manage products, suppliers, stock levels and customer orders.</li>
+        <li>Implemented backend operations for inventory updates, order processing and relational data management.</li>
+      </ul>
+      <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div>
+    </article>
+    <article class="item">
+      <h3>Kollywood Auction 2026</h3>
+      <p class="sub">Multiplayer movie auction platform</p>
+      <ul>
+        <li>Developed a multiplayer auction platform with production-house budgets and competitive bidding.</li>
+        <li>Implemented auction rooms, bid validation, countdowns, auction settlement and portfolio management.</li>
+      </ul>
+      <div class="chips"><span class="chip">Java</span><span class="chip">Spring Boot</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">MySQL</span><span class="chip">HTML</span><span class="chip">CSS</span><span class="chip">JavaScript</span><span class="chip">Bootstrap</span></div>
+    </article>
+    <article class="item">
+      <h3>Kelli AI</h3>
+      <p class="sub">AI-powered voice assistant</p>
+      <ul>
+        <li>Developed a browser-based assistant supporting natural voice conversations using Vapi AI.</li>
+        <li>Integrated voice services and designed a user-friendly conversational interface.</li>
+      </ul>
+      <div class="chips"><span class="chip">JavaScript</span><span class="chip">Vapi AI</span><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Node.js</span><span class="chip">Express.js</span><span class="chip">MySQL</span></div>
+    </article>
+  </section>
+
+  <section class="panel" id="experience" role="tabpanel" aria-labelledby="t-experience" hidden>
+    <article class="item">
+      <div class="row"><h3>Embedded Systems Intern</h3><span class="when">12 May 2026 – 10 June 2026</span></div>
+      <p class="sub">Crescent Infotech, Erode, Tamil Nadu</p>
+      <ul>
+        <li>Completed practical training in embedded C, microcontroller programming and hardware interfacing.</li>
+        <li>Worked with sensor integration, embedded application development and debugging.</li>
+      </ul>
+    </article>
+    <h2 style="margin-top:28px">Certifications and activities</h2>
+    <article class="item">
+      <ul style="margin:0">
+        <li>Java Programming – Infosys Springboard</li>
+        <li>Introduction to MongoDB – MongoDB</li>
+        <li>C Programming: Pointers in C – Infosys Springboard</li>
+        <li>IEEE Student Member, Karpagam College of Engineering (June 2025 – present)</li>
+      </ul>
+    </article>
+  </section>
+
+  <section class="panel" id="skills" role="tabpanel" aria-labelledby="t-skills" hidden>
+    <div class="skills">
+      <div class="item"><h3>Languages</h3><div class="chips"><span class="chip">Java</span><span class="chip">C (basics)</span><span class="chip">JavaScript</span></div></div>
+      <div class="item"><h3>Backend</h3><div class="chips"><span class="chip">Spring Boot</span><span class="chip">Spring Core</span><span class="chip">Spring Data JPA</span><span class="chip">Hibernate</span><span class="chip">JDBC</span></div></div>
+      <div class="item"><h3>Java concepts</h3><div class="chips"><span class="chip">OOP</span><span class="chip">Collections</span><span class="chip">Exception handling</span><span class="chip">Multithreading</span><span class="chip">Generics</span><span class="chip">Lambda expressions</span><span class="chip">Streams API</span></div></div>
+      <div class="item"><h3>Frontend</h3><div class="chips"><span class="chip">HTML5</span><span class="chip">CSS3</span><span class="chip">Bootstrap</span></div></div>
+      <div class="item"><h3>Databases</h3><div class="chips"><span class="chip">MySQL</span><span class="chip">SQL</span><span class="chip">Joins</span><span class="chip">CRUD operations</span><span class="chip">Database relationships</span></div></div>
+      <div class="item"><h3>Tools</h3><div class="chips"><span class="chip">Git</span><span class="chip">GitHub</span><span class="chip">Postman</span><span class="chip">IntelliJ IDEA</span><span class="chip">VS Code</span><span class="chip">Maven</span></div></div>
+    </div>
+  </section>
+
+  <section class="panel" id="education" role="tabpanel" aria-labelledby="t-education" hidden>
+    <article class="item">
+      <div class="row"><h3>Karpagam College of Engineering</h3><span class="when">2024 – 2028</span></div>
+      <p class="sub">B.E. Electronics and Communication Engineering, Coimbatore · CGPA 7.93</p>
+    </article>
+    <article class="item">
+      <div class="row"><h3>KSR Matriculation School</h3><span class="when">Jun 2023 – Mar 2024</span></div>
+      <p class="sub">Higher Secondary Certificate (HSC), Namakkal · 80%</p>
+    </article>
+    <article class="item">
+      <div class="row"><h3>Avvai KSR Matric High School</h3><span class="when">Jun 2021 – May 2022</span></div>
+      <p class="sub">Secondary School Certificate (SSLC), Namakkal · 96%</p>
+    </article>
+  </section>
+
+  <footer>Want to work together? <a href="mailto:ckishorre2007@gmail.com">ckishorre2007@gmail.com</a></footer>
+</div>
+
+<script>
+(function(){
+  var tabs=[].slice.call(document.querySelectorAll('.tab'));
+  function show(name){
+    tabs.forEach(function(t){
+      var on=t.dataset.tab===name;
+      t.setAttribute('aria-selected',on);
+      t.tabIndex=on?0:-1;
+      document.getElementById(t.dataset.tab).hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){show(t.dataset.tab);try{history.replaceState(null,'','#'+t.dataset.tab)}catch(e){}});
+    t.addEventListener('keydown',function(e){
+      var n=e.key==='ArrowRight'?i+1:e.key==='ArrowLeft'?i-1:null;
+      if(n===null)return;
+      n=(n+tabs.length)%tabs.length;tabs[n].focus();tabs[n].click();
+    });
+  });
+  var h=location.hash.slice(1);
+  if(['projects','experience','skills','education'].indexOf(h)>-1)show(h);
+  window.addEventListener('hashchange',function(){
+    var k=location.hash.slice(1);
+    if(['projects','experience','skills','education'].indexOf(k)>-1)show(k);
+  });
+})();
+</script>
+</body>
+</html>
